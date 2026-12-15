@@ -1,0 +1,8 @@
+{
+  "name": "dependabot-demo-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "follow-redirects": "1.14.1"
+  }
+}
